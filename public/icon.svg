@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#1D4ED8"/>
+  <rect x="64" y="64" width="384" height="384" rx="76" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="6"/>
+  <text x="256" y="295" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="184" letter-spacing="-8">MQ</text>
+  <path d="M160 356 L352 356" stroke="#93C5FD" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="160" cy="356" r="10" fill="#FFFFFF"/>
+  <circle cx="352" cy="356" r="10" fill="#FFFFFF"/>
+</svg>

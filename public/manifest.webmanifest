@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "Dịch Thuật MQ",
+  "short_name": "Dịch MQ",
+  "description": "Dịch màn hình sắc nét, tài liệu song ngữ, Cabin 2 cột dịch chéo đa ngôn ngữ và điều khiển giọng nói 100%.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F8FAFC",
+  "theme_color": "#1D4ED8",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

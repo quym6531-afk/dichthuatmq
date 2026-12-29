@@ -1,0 +1,6 @@
+{
+  "name": "Dịch Thuật MQ",
+  "description": "Ứng dụng PWA dịch thuật đa phương thức siêu tốc: dịch màn hình đồng bộ cuộn trang, xóa nền OCR không viền khung, xem & xuất tài liệu song ngữ 8 định dạng, Cabin 2 cột dịch chéo đa ngôn ngữ và điều khiển giọng nói 100%.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
